@@ -1,0 +1,289 @@
+.proposal-page{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+        135deg,
+        #ffd6e8,
+        #ffc2d1,
+        #ffe8f0,
+        #f8d5ff
+    );
+}
+
+.proposal-card{
+
+    width:600px;
+
+    padding:50px;
+
+    text-align:center;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+
+    position:relative;
+
+    z-index:10;
+}
+
+.proposal-heart{
+
+    font-size:70px;
+
+    margin-bottom:20px;
+}
+
+.proposal-card h1{
+
+    color:#ff2d75;
+
+    font-size:48px;
+
+    margin-bottom:20px;
+}
+
+.proposal-card p{
+
+    font-size:22px;
+
+    color:#555;
+
+    margin-bottom:40px;
+}
+
+ 
+.proposal-buttons{
+
+    position: relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:180px;
+
+    margin-top:20px;
+
+    height:80px;
+}
+.yes-btn{
+
+    background:#ff2d75;
+
+    color:white;
+
+    border:none;
+
+    padding:18px 40px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    box-shadow:0 0 25px hotpink;
+}
+
+.no-btn{
+
+    background:#555;
+
+    color:white;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+    transition:.3s;
+
+    user-select:none;
+}
+
+.no-btn:hover{
+
+    background:#333;
+}
+
+/* ===========================
+   Moving NO Button
+=========================== */
+
+.moving-no-btn{
+
+    position:fixed;
+
+    width:180px;
+
+    height:60px;
+
+    background:#555;
+
+    color:white;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+    transition:
+        background .3s,
+        box-shadow .3s;
+
+    user-select:none;
+
+    z-index:9999;
+    
+}
+
+.moving-no-btn:hover{
+
+    background:#333;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+}
+
+.accepted-message{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    font-size:45px;
+
+    font-weight:bold;
+
+    color:#ff2d75;
+
+    text-align:center;
+
+    z-index:99999;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(10px);
+
+    animation:popIn .8s ease;
+}
+
+@keyframes popIn{
+
+    from{
+
+        transform:scale(.5);
+
+        opacity:0;
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width:768px){
+
+    .proposal-card{
+
+        width:92%;
+
+        padding:30px 20px;
+
+        border-radius:22px;
+    }
+
+    .proposal-heart{
+
+        font-size:55px;
+
+        margin-bottom:15px;
+    }
+
+    .proposal-card h1{
+
+        font-size:clamp(32px,9vw,42px);
+
+        line-height:1.2;
+
+        margin-bottom:15px;
+    }
+
+    .proposal-card p{
+
+        font-size:18px;
+
+        line-height:1.5;
+
+        margin-bottom:30px;
+    }
+
+    .proposal-buttons{
+
+        gap:15px;
+
+        flex-wrap:wrap;
+    }
+
+    .yes-btn{
+
+        padding:15px 30px;
+
+        font-size:18px;
+
+        min-width:140px;
+    }
+
+    .moving-no-btn{
+
+        width:140px !important;
+
+        height:50px !important;
+
+        font-size:16px !important;
+    }
+
+}

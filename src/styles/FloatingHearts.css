@@ -1,0 +1,44 @@
+.floating-hearts-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.floating-heart {
+  position: absolute;
+  bottom: -60px;
+  opacity: 0;
+  animation-name: floatingHeartAnimation;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes floatingHeartAnimation {
+
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  30% {
+    transform: translate(-10px, -30vh) rotate(90deg);
+  }
+
+  60% {
+    transform: translate(10px, -70vh) rotate(180deg);
+  }
+
+  100% {
+    transform: translate(-15px, -120vh) rotate(360deg);
+    opacity: 0;
+  }
+}
